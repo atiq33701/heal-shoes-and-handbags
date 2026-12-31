@@ -1,0 +1,1 @@
+import Link from "next/link";export default function N(){return <div className="text-center py-24"><h1 className="text-5xl font-black">404</h1><p className="my-4">Page not found.</p><Link href="/shop" className="underline">Shop Women</Link></div>}

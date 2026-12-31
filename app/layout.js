@@ -1,0 +1,1 @@
+import "./globals.css";import {Shell} from "@/components/Store";export const metadata={title:"VELORA | Women Heels & Handbags",description:"Women heels, shoes, handbags and purses."};export default function RootLayout({children}){return <html lang="en"><body><Shell>{children}</Shell></body></html>}
